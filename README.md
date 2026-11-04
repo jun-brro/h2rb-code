@@ -2,6 +2,8 @@
 
 # Human-to-Robot Transfer via Bridging Representation and Action Space in VLAs (H2RB)
 
+#### CoRL 2026 Workshop Scaling H2R ORAL PRESENTATION
+
 [![Project](https://img.shields.io/badge/Project-H2RB-b74132)](https://junhyeong-park.me/h2rb/)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.04391-b31b1b)](https://arxiv.org/abs/2611.04391)
 [![Backbone](https://img.shields.io/badge/Backbone-RLDX--1--IMG-blue)](https://github.com/RLWRLD/RLDX-1)
