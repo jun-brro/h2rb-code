@@ -1,0 +1,24 @@
+{
+  "episodes": [
+    {
+      "actions": "/path/to/source_a/episode_000000.npy",
+      "domain": 0,
+      "split": "train"
+    },
+    {
+      "actions": "/path/to/source_b/episode_000000.npy",
+      "domain": 1,
+      "split": "train"
+    },
+    {
+      "actions": "/path/to/source_a/episode_000001.npy",
+      "domain": 0,
+      "split": "val"
+    },
+    {
+      "actions": "/path/to/source_b/episode_000001.npy",
+      "domain": 1,
+      "split": "val"
+    }
+  ]
+}

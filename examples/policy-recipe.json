@@ -1,0 +1,23 @@
+{
+  "base_model": "RLWRLD/RLDX-1-PT-IMG",
+  "seed": 42,
+  "tokenizer_weights": "/path/to/tokenizer/model.safetensors",
+  "tokenizer_stats": "/path/to/normalization.json",
+  "sampling_mode": "deterministic_full_cycle_matched",
+  "datasets": [
+    {
+      "path": "/path/to/canonical_source_a",
+      "domain": 0,
+      "weight": 0.5,
+      "latent_cache": "/path/to/latent_cache_a",
+      "geometry_root": "/path/to/geometry_a"
+    },
+    {
+      "path": "/path/to/canonical_source_b",
+      "domain": 1,
+      "weight": 0.5,
+      "latent_cache": "/path/to/latent_cache_b",
+      "geometry_root": "/path/to/geometry_b"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+This project includes modified components from RLWRLD/RLDX-1 and NVIDIA Isaac GR00T
+under Apache-2.0. Original notices in vendored files are retained.
+Action-only temporal tokenizer blocks are adapted from the research Action Latent
+Tokenizer V4 implementation. See docs/provenance.md for scope and provenance.
